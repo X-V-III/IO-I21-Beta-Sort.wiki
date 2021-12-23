@@ -1,2 +1,2 @@
-##Welcome to the IO-I21-Beta-Sort wiki!
+## Welcome to the IO-I21-Beta-Sort wiki!
 ---
